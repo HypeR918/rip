@@ -14,5 +14,5 @@ class Note(Base):
     id = Column(Integer, primary_key=True, index=True)
     title = Column(String, index=True)
     content = Column(String)
-    user_id = Column(Integer, ForeignKey("users.id")) # Связь с пользователем (Лаб 8)
+    user_id = Column(Integer, ForeignKey("users.id"))
     owner = relationship("User", back_populates="notes")
